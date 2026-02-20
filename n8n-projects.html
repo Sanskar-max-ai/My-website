@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>n8n Automations | Sanskar.AI</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&family=Space+Grotesk:wght@300;500;700&display=swap"
+        rel="stylesheet">
+    <style>
+        .project-header {
+            padding: 8rem 5% 4rem;
+            text-align: center;
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            padding: 0 5% 4rem;
+        }
+
+        .project-card {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 15px;
+            overflow: hidden;
+            transition: transform 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary-color);
+        }
+
+        .project-image {
+            width: 100%;
+            height: 200px;
+            background: #1a1a2e;
+            /* Placeholder dark bg */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-color);
+            font-family: var(--font-heading);
+            font-size: 1.2rem;
+            border-bottom: 1px solid var(--card-border);
+        }
+
+        .project-details {
+            padding: 1.5rem;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 2rem;
+            color: var(--primary-color);
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo">Sanskar<span class="highlight">.AI</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#work">Work</a></li>
+            <li><a href="index.html#contact" class="btn-primary">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </nav>
+
+    <header class="project-header">
+        <h1>n8n <span class="highlight">Workflow Automations</span></h1>
+        <p style="max-width: 600px; margin: 1rem auto; color: #a0aec0;">
+            A deep dive into the complex automation architectures I've built to save time and scale operations.
+        </p>
+    </header>
+
+    <section class="project-grid">
+        <!-- Project 1 -->
+        <div class="project-card">
+            <div class="project-image">
+                <!-- Placeholder for User Image -->
+                [Snapshot of CRM Workflow]
+            </div>
+            <div class="project-details">
+                <h3>Lead Enrichment Pipeline</h3>
+                <p style="font-size: 0.9rem; margin-bottom: 1rem; color: #cbd5e0;">
+                    Automated scraping of LinkedIn data for new signups, enriching profiles with Apollo API, and syncing
+                    to HubSpot.
+                </p>
+                <ul class="modal-tech-list">
+                    <li>n8n</li>
+                    <li>HubSpot</li>
+                    <li>Apollo API</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card">
+            <div class="project-image">
+                <!-- Placeholder for User Image -->
+                [Snapshot of Invoice Parser]
+            </div>
+            <div class="project-details">
+                <h3>AI Invoice Parser</h3>
+                <p style="font-size: 0.9rem; margin-bottom: 1rem; color: #cbd5e0;">
+                    Watches Gmail for PDF attachments, uses OpenAI Vision to extract totals/dates, and creates entries
+                    in QuickBooks.
+                </p>
+                <ul class="modal-tech-list">
+                    <li>Gmail API</li>
+                    <li>OpenAI Vision</li>
+                    <li>QuickBooks</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card">
+            <div class="project-image">
+                <!-- Placeholder for User Image -->
+                [Snapshot of Social Scheduler]
+            </div>
+            <div class="project-details">
+                <h3>Content Distribution Bot</h3>
+                <p style="font-size: 0.9rem; margin-bottom: 1rem; color: #cbd5e0;">
+                    Takes a single Notion doc and formats it for LinkedIn, Twitter, and Instagram, auto-posting at
+                    optimal times.
+                </p>
+                <ul class="modal-tech-list">
+                    <li>Notion</li>
+                    <li>Twitter API</li>
+                    <li>GPT-4</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <div style="text-align: center; margin-bottom: 4rem;">
+        <a href="index.html#work" class="back-link">← Back to Portfolio</a>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Sanskar.AI | Automation Architect</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

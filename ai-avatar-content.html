@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Avatar Content | Sanskar.AI</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&family=Space+Grotesk:wght@300;500;700&display=swap"
+        rel="stylesheet">
+    <style>
+        .project-header {
+            padding: 8rem 5% 4rem;
+            text-align: center;
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            padding: 0 5% 4rem;
+        }
+
+        .project-card {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 15px;
+            overflow: hidden;
+            transition: transform 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary-color);
+        }
+
+        .project-visual {
+            width: 100%;
+            height: 180px;
+            background: rgba(0, 0, 0, 0.3);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-bottom: 1px solid var(--card-border);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .flow-step {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 5px;
+            z-index: 2;
+        }
+
+        .step-icon {
+            font-size: 2rem;
+            filter: drop-shadow(0 0 10px rgba(0, 240, 255, 0.3));
+        }
+
+        .step-label {
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--text-color);
+            opacity: 0.8;
+        }
+
+        .flow-arrow {
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            margin: 0 10px;
+            opacity: 0.5;
+        }
+
+        .project-details {
+            padding: 1.5rem;
+        }
+
+        .problem-box {
+            background: rgba(255, 0, 85, 0.1);
+            border-left: 3px solid var(--accent-color);
+            padding: 10px;
+            font-size: 0.85rem;
+            margin-bottom: 1rem;
+            border-radius: 4px;
+        }
+
+        .result-badge {
+            display: inline-block;
+            margin-top: 1rem;
+            padding: 5px 10px;
+            background: rgba(0, 240, 255, 0.1);
+            border: 1px solid var(--primary-color);
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: bold;
+            color: var(--primary-color);
+            box-shadow: 0 0 10px rgba(0, 240, 255, 0.1);
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 2rem;
+            color: var(--primary-color);
+            font-weight: bold;
+        }
+
+        .modal-tech-list {
+            list-style: none;
+            display: flex;
+            gap: 0.5rem;
+            margin-top: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .modal-tech-list li {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 0.2rem 0.6rem;
+            border-radius: 4px;
+            font-size: 0.8rem;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo">Sanskar<span class="highlight">.AI</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#work">Work</a></li>
+            <li><a href="index.html#contact" class="btn-primary">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </nav>
+
+    <header class="project-header">
+        <h1>Synthetic <span class="highlight">Media Engine</span></h1>
+        <p style="max-width: 600px; margin: 1rem auto; color: #a0aec0;">
+            Scaling video production to infinity without cameras, studios, or actors.
+        </p>
+    </header>
+
+    <section class="project-grid">
+        <!-- Project 1: Shorts -->
+        <div class="project-card">
+            <div class="project-visual">
+                <div class="flow-step"><span class="step-icon">📝</span><span class="step-label">Blog URL</span></div>
+                <div class="flow-arrow">→</div>
+                <div class="flow-step"><span class="step-icon">🎥</span><span class="step-label">HeyGen</span></div>
+                <div class="flow-arrow">→</div>
+                <div class="flow-step"><span class="step-icon">📱</span><span class="step-label">TikTok</span></div>
+            </div>
+            <div class="project-details">
+                <h3>Blog-to-Video Converter</h3>
+                <div class="problem-box"><strong>Problem:</strong> Great blog content was sitting unread because people
+                    prefer watching short videos.</div>
+                <p style="margin-top: 1rem; color: #cbd5e0;"><strong>Solution:</strong> A pipeline that summarizes blogs
+                    into scripts and generates an AI avatar video for TikTok/Reels.</p>
+                <div class="result-badge">⚡ Result: 100k+ Video Views</div>
+                <ul class="modal-tech-list">
+                    <li>HeyGen</li>
+                    <li>GPT-4</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Project 2: Outreach -->
+        <div class="project-card">
+            <div class="project-visual">
+                <div class="flow-step"><span class="step-icon">🧍</span><span class="step-label">Prospect</span></div>
+                <div class="flow-arrow">→</div>
+                <div class="flow-step"><span class="step-icon">🗣️</span><span class="step-label">Clone Voice</span>
+                </div>
+                <div class="flow-arrow">→</div>
+                <div class="flow-step"><span class="step-icon">📨</span><span class="step-label">Video Email</span>
+                </div>
+            </div>
+            <div class="project-details">
+                <h3>Personalized Video Outreach</h3>
+                <div class="problem-box"><strong>Problem:</strong> Cold emails are ignored. Generic templates don't
+                    convert.</div>
+                <p style="margin-top: 1rem; color: #cbd5e0;"><strong>Solution:</strong> Generating 1,000 unique videos
+                    where the AI says the prospect's name and company.</p>
+                <div class="result-badge">⚡ Result: 3x Reply Rate</div>
+                <ul class="modal-tech-list">
+                    <li>Tavus/Huny</li>
+                    <li>Python</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <div style="text-align: center; margin-bottom: 4rem;">
+        <a href="index.html#work" class="back-link">← Back to Portfolio</a>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Sanskar.AI | Automation Architect</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
